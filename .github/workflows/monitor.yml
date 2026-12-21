@@ -2,7 +2,7 @@ name: tennis-notify
 on:
   schedule:
     # 日本時間 6:00〜23:59 に5分おき（cron は UTC）
-    - cron: "2-59/5 0-14,21-23 * * *"
+    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       test:
