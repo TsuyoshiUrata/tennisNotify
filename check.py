@@ -50,6 +50,8 @@ def make_session():
 
 
 def is_target(day, hour):
+    """########"""
+    return True
     if day.weekday() >= 5 or jpholiday.is_holiday(day):
         return True
     return day.weekday() == 4 and hour >= 19
