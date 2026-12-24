@@ -1,8 +1,5 @@
 name: tennis-notify
 on:
-  schedule:
-    # UTC時間で24時間、5分おき
-    - cron: "*/5 * * * *"
   workflow_dispatch:
     inputs:
       test:
